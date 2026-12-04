@@ -136,16 +136,5 @@ ai-proctoring-system/
 
 Feel free to fork the repository and submit pull requests.
 
----
 
-## Contact
-
-**Anjali Mishra**
-📩 [go4anjali08@gmail.com](mailto:go4anjali08@gmail.com)
-🔗 GitHub: https://github.com/Anju0825
-🔗 LinkedIn: https://linkedin.com/in/anjali-mishra-792b77205
-
----
-
-⭐ If you found this project useful, consider giving it a star!
 
